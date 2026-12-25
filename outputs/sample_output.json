@@ -1,0 +1,6 @@
+{
+    "complaint": "Check whether the category and priority are correct, and verify that every complaint is saved in database/maintenance.db.",
+    "category": "Unknown",
+    "priority": "Low",
+    "explanation": "No complaint details were provided, so there is insufficient information to determine the appropriate category or priority."
+}
